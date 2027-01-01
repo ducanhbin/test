@@ -1,0 +1,1 @@
+package net.minecraftforge.registries; public class ForgeRegistries { public static final IForgeRegistry ITEMS=new Registry(); public static class Registry implements IForgeRegistry {public Object getKey(Object item){return item;}} }

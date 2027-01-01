@@ -1,0 +1,9 @@
+tests/policy-stubs/net/minecraft/world/InteractionHand.java
+tests/policy-stubs/net/minecraft/world/entity/Entity.java
+tests/policy-stubs/net/minecraft/world/entity/player/Player.java
+tests/policy-stubs/net/minecraft/world/item/ItemStack.java
+tests/policy-stubs/net/minecraftforge/registries/ForgeRegistries.java
+tests/policy-stubs/net/minecraftforge/registries/IForgeRegistry.java
+tests/policy-stubs/org/lwjgl/opengl/GL14C.java
+tests/policy-stubs/org/lwjgl/system/MemoryStack.java
+tests/PolicySmoke.java

@@ -1,0 +1,1 @@
+package net.minecraft.world.damagesource;public final class DamageSources {public DamageSource m_269264_(){return new DamageSource();}}

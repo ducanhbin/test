@@ -1,0 +1,1 @@
+package com.guardianvillager.combat; public class QaSwordGate {public static void onAiTick(Object l){}}

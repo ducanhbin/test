@@ -1,0 +1,1 @@
+package net.minecraftforge.event.server;import net.minecraft.server.MinecraftServer;public final class ServerStoppedEvent {private final MinecraftServer s;public ServerStoppedEvent(MinecraftServer s){this.s=s;}public MinecraftServer getServer(){return s;}}

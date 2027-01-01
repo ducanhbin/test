@@ -1,0 +1,1 @@
+package org.lwjgl.system;import java.nio.IntBuffer;public class MemoryStack implements AutoCloseable {public static int closes;public static MemoryStack stackPush(){return new MemoryStack();} public IntBuffer ints(int value){return IntBuffer.allocate(1).put(0,value);} public void close(){closes++;}}

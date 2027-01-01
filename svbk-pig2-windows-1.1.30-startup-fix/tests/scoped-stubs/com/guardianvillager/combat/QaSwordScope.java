@@ -1,0 +1,1 @@
+package com.guardianvillager.combat; public class QaSwordScope {public static boolean isQaServer(Object s){return s instanceof net.minecraft.client.server.IntegratedServer v && "SVBK QA - TEST COPY".equals(v.m_129910_().m_5462_());}}

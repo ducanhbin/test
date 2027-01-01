@@ -1,0 +1,3 @@
+package com.guardianvillager.combat;
+import java.util.Set;import kakiku.pig2mod.entity.Pig2;
+public final class Pig2GameAccess {public static boolean shuttingDown(){return Pig2.shutting;}public static boolean ending(Object e){return ((Pig2)e).ending;}public static void setEnding(Object e,boolean b){((Pig2)e).ending=b;}public static Set<Object> alive(Object e){return Pig2.LIVE;}public static Object backup(Object e){return ((Pig2)e).backup;}}

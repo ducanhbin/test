@@ -1,0 +1,1 @@
+package net.minecraft.client;public final class Minecraft {public static Object active;private static final Minecraft INSTANCE=new Minecraft();public static Minecraft m_91087_(){return INSTANCE;}public Object m_91092_(){return active;}}

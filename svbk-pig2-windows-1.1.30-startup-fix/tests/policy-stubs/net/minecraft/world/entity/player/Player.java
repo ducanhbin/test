@@ -1,0 +1,1 @@
+package net.minecraft.world.entity.player;import net.minecraft.world.item.ItemStack;import net.minecraft.world.InteractionHand;public class Player extends net.minecraft.world.entity.Entity {public ItemStack stack;public Player(ItemStack s){stack=s;}public ItemStack m_21120_(InteractionHand hand){return stack;}}

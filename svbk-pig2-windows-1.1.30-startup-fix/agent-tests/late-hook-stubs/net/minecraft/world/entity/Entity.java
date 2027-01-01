@@ -1,0 +1,2 @@
+package net.minecraft.world.entity;import java.util.UUID;
+public abstract class Entity {public enum RemovalReason {DISCARDED,KILLED} public abstract int m_19879_();public abstract UUID m_20148_();public abstract Object m_9236_();public abstract boolean m_213877_();}

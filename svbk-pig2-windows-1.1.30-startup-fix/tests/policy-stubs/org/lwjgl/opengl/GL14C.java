@@ -1,0 +1,1 @@
+package org.lwjgl.opengl;import java.nio.IntBuffer;public class GL14C {public static int calls,mode,first,count;public static void glMultiDrawArrays(int m,IntBuffer f,IntBuffer c){calls++;mode=m;first=f.get(0);count=c.get(0);}}

@@ -1,0 +1,3 @@
+package com.guardianvillager.combat;
+import kakiku.pig2mod.entity.Pig2;
+public final class ScopedPig2End {public static int ready,success,abort,inconclusive;public static boolean clientApproved;public static boolean claimClient(Object e,Object reason){return clientApproved;}public static boolean enabled(Object e){return e instanceof Pig2 p&&p.level.qa;}public static boolean claimAlternate(Object e){return true;}public static void ready(Object e){ready++;}public static boolean completeServer(Object e){success++;return false;}public static void abort(Object e,String why){abort++;}public static void inconclusive(Object e,String why){inconclusive++;}}

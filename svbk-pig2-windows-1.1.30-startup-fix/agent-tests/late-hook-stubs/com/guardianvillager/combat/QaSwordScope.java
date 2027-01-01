@@ -1,0 +1,1 @@
+package com.guardianvillager.combat;import net.minecraft.server.MinecraftServer;public final class QaSwordScope {public static boolean isQaServer(Object s){return s instanceof MinecraftServer v&&v.qa;}}

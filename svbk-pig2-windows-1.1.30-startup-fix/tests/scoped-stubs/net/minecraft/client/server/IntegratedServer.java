@@ -1,0 +1,2 @@
+package net.minecraft.client.server;
+public class IntegratedServer { public int tick;public int m_129921_(){return tick;}private final Data world; public IntegratedServer(String name){world=new Data(name);} public Data m_129910_(){return world;} public static class Data {private final String name;public Data(String n){name=n;}public String m_5462_(){return name;}} }

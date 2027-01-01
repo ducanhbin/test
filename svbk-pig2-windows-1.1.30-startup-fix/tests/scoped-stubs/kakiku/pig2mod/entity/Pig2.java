@@ -1,0 +1,3 @@
+package kakiku.pig2mod.entity;
+import java.util.UUID;
+public class Pig2 {private final Object level;private final int id;private final UUID uuid;public boolean removed;public double m_20185_(){return 0;}public double m_20186_(){return 0;}public double m_20189_(){return 0;}public int discards;public void m_146870_(){discards++;}public Pig2(Object l,int i,UUID u){level=l;id=i;uuid=u;}public Object m_9236_(){return level;}public int m_19879_(){return id;}public UUID m_20148_(){return uuid;}public boolean m_213877_(){return removed;}}

@@ -1,0 +1,2 @@
+package com.guardianvillager.combat;
+public final class LatePig2Bridge {public static boolean active;public static boolean isActive(Object s){return active;}public static void begin(Object s){}public static void poll(Object s){}public static void end(Object s){}}

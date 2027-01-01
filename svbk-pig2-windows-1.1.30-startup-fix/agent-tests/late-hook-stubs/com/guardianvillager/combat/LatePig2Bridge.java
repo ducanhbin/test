@@ -1,0 +1,1 @@
+package com.guardianvillager.combat;import net.minecraft.server.MinecraftServer;public final class LatePig2Bridge {public static boolean isActive(Object s){return s instanceof MinecraftServer v&&v.active;}}

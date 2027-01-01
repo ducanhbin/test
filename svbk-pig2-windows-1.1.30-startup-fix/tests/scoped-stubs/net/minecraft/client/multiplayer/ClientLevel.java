@@ -1,0 +1,2 @@
+package net.minecraft.client.multiplayer;
+public class ClientLevel {private final String dim;public ClientLevel(){this("overworld");}public ClientLevel(String dim){this.dim=dim;}public String m_46472_(){return dim;}public Object m_6815_(int id){return null;}}

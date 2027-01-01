@@ -1,0 +1,1 @@
+package com.guardianvillager.combat;public final class TargetDiagnostics{public static void note(String value){}}
